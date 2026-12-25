@@ -2,6 +2,8 @@
 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/founden-bot/video-ad-breakdown/blob/main/video_ad_breakdown.ipynb)
 [![Web Tool](https://img.shields.io/badge/No--Code%20Web%20Tool-suprsonic.ai%2Fad--breakdown-004BE6)](https://suprsonic.ai/ad-breakdown?utm_source=video-ad-breakdown&utm_medium=github)
+[![npm](https://img.shields.io/badge/npm-video--ad--breakdown-CB3837)](https://www.npmjs.com/package/video-ad-breakdown)
+[![Hugging Face Space](https://img.shields.io/badge/HF%20Space-suprsonic%2Fvideo--ad--breakdown-FFD21E)](https://huggingface.co/spaces/suprsonic/video-ad-breakdown)
 
 Bulk reverse-engineer competitor **TikTok, Instagram Reels, YouTube Shorts, YouTube, and Facebook video ads** into structured **hooks, clean scripts, timestamps, pacing metrics, and scene-by-scene storyboards**.
 
@@ -24,9 +26,9 @@ pip install git+https://github.com/founden-bot/video-ad-breakdown.git
 export SUPRSONIC_API_KEY="omk_..."
 ```
 
-Or use Suprsonic's official Python SDK directly from PyPI (`pip install suprsonic>=0.3.19` and call `client.ad_breakdown(url=...)`).
+Or use Suprsonic's official Python SDK directly from PyPI (`pip install suprsonic>=0.3.19` and call `client.ad_breakdown(url=...)`), or run zero-install in Node.js (`npx video-ad-breakdown <url>` via [npm](https://www.npmjs.com/package/video-ad-breakdown)).
 
-Get a free API key with **50 free credits (6 full ad breakdowns, no card)** at [suprsonic.ai/get-api-key](https://suprsonic.ai/get-api-key?utm_source=video-ad-breakdown&utm_medium=github). After that, buy prepaid Stripe credit packs once ($9 for 500 credits = 62 ads, $25 for 2,000 credits = 250 ads, no subscription, credits never expire).
+Get a free API key with **25 free credits (3 full ad breakdowns, no card)** at [suprsonic.ai/get-api-key](https://suprsonic.ai/get-api-key?utm_source=video-ad-breakdown&utm_medium=github). After that, buy prepaid Stripe credit packs once ($9 for 500 credits = 62 ads, $29 for 2,500 credits = 312 ads, no subscription, credits never expire).
 
 ### Break down a single ad
 
@@ -78,8 +80,8 @@ Download 1-click workflow JSON templates for feeding competitor ad URLs from Air
 ## Pricing
 
 - **8 credits per ad breakdown** ($0 on failed downloads or private posts)
-- **50 free credits on signup** (6 ads, no card required)
-- **One-time Stripe packs (no subscription):** [$9 Starter Pack (500 cr = 62 ads)](https://suprsonic.ai/get-api-key?buy_pack=starter_500&sent_by=ad_breakdown&utm_source=video-ad-breakdown&utm_medium=github) · [$25 Builder Pack (2,000 cr = 250 ads)](https://suprsonic.ai/get-api-key?buy_pack=builder_2000&sent_by=ad_breakdown&utm_source=video-ad-breakdown&utm_medium=github)
+- **25 free credits on signup** (3 full ads, no card required)
+- **One-time Stripe packs (no subscription):** [$9 Starter Pack (500 cr = 62 ads)](https://suprsonic.ai/get-api-key?buy_pack=starter_500&sent_by=ad_breakdown&utm_source=video-ad-breakdown&utm_medium=github) · [$29 Developer Pack (2,500 cr = 312 ads)](https://suprsonic.ai/get-api-key?buy_pack=dev_29&sent_by=ad_breakdown&utm_source=video-ad-breakdown&utm_medium=github)
 
 ## License
 
