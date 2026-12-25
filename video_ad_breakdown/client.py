@@ -66,7 +66,7 @@ def breakdown_url(
     key = (api_key or os.environ.get("SUPRSONIC_API_KEY") or "").strip()
     if not key:
         raise AdBreakdownError(
-            "Missing SUPRSONIC_API_KEY. Get 50 free credits (6 ads, no card) at "
+            "Missing SUPRSONIC_API_KEY. Get 25 free credits (3 ads, no card) at "
             "https://suprsonic.ai/get-api-key?utm_source=video-ad-breakdown&utm_medium=cli",
             status=401,
         )
