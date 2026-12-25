@@ -10,7 +10,7 @@ Use this skill when a user asks to tear down, reverse-engineer, or analyze compe
 ## Preferred execution
 
 1. Install if missing: `pip install git+https://github.com/founden-bot/video-ad-breakdown.git` (or `pip install suprsonic>=0.3.19`)
-2. Ensure `SUPRSONIC_API_KEY` is set (50 free credits = 6 ads at `https://suprsonic.ai/get-api-key`).
+2. Ensure `SUPRSONIC_API_KEY` is set (25 free credits = 3 ads at `https://suprsonic.ai/get-api-key`).
 3. Run:
 
 ```bash
