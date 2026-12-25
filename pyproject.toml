@@ -1,0 +1,48 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "video-ad-breakdown"
+version = "0.1.0"
+description = "Bulk reverse-engineer TikTok, Instagram Reels, and YouTube video ads into structured hooks, scripts, transcripts, pacing metrics, and scene-by-scene storyboards (CSV, Markdown, JSON)."
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.10"
+authors = [{ name = "Suprsonic", email = "support@suprsonic.ai" }]
+keywords = [
+    "video-ad-breakdown",
+    "ad-teardown",
+    "tiktok-ads",
+    "instagram-reels-ads",
+    "youtube-ads",
+    "ugc-creative-strategy",
+    "performance-marketing",
+    "hook-analysis",
+    "creative-strategist",
+    "ad-script-extractor",
+    "suprsonic",
+]
+classifiers = [
+    "Environment :: Console",
+    "Intended Audience :: Developers",
+    "Topic :: Multimedia :: Video",
+    "Programming Language :: Python :: 3",
+]
+dependencies = []
+
+[project.scripts]
+video-ad-breakdown = "video_ad_breakdown.cli:main"
+
+[project.urls]
+Homepage = "https://suprsonic.ai/ad-breakdown?utm_source=video-ad-breakdown&utm_medium=pypi"
+Pricing = "https://suprsonic.ai/get-api-key?buy_pack=starter_500&sent_by=ad_breakdown&utm_source=video-ad-breakdown&utm_medium=pypi"
+Source = "https://github.com/founden-bot/video-ad-breakdown"
+Issues = "https://github.com/founden-bot/video-ad-breakdown/issues"
+
+[tool.hatch.build.targets.wheel]
+packages = ["video_ad_breakdown"]
+
+[tool.hatch.build.targets.sdist]
+include = ["video_ad_breakdown/", "tests/", "video_ad_breakdown.ipynb", "README.md", "LICENSE"]
