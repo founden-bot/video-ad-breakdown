@@ -1,0 +1,53 @@
+{
+  "name": "video-ad-breakdown",
+  "version": "0.1.2",
+  "description": "Turn TikTok, Instagram Reels, and YouTube video ad URLs into structured hook, script, transcript, pacing, and scene-by-scene breakdowns from Node.js or CLI. Zero dependencies; export CSV, JSON, or Markdown briefs.",
+  "license": "MIT",
+  "type": "module",
+  "main": "./index.js",
+  "types": "./index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "default": "./index.js"
+    }
+  },
+  "bin": {
+    "video-ad-breakdown": "bin/cli.js"
+  },
+  "files": [
+    "index.js",
+    "index.d.ts",
+    "bin/cli.js",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.js"
+  },
+  "keywords": [
+    "video-ad-breakdown",
+    "ad-creative-analysis",
+    "tiktok-ads",
+    "instagram-reels",
+    "youtube-ads",
+    "ugc-ads",
+    "creative-strategist",
+    "hook-analysis",
+    "storyboard",
+    "performance-marketing",
+    "video-analysis",
+    "nodejs",
+    "cli",
+    "suprsonic"
+  ],
+  "homepage": "https://suprsonic.ai/ad-breakdown?utm_source=video-ad-breakdown&utm_medium=npm",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/founden-bot/video-ad-breakdown.git"
+  },
+  "author": "Suprsonic <support@suprsonic.ai>"
+}
