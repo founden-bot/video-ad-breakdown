@@ -87,3 +87,20 @@ Download 1-click workflow JSON templates for feeding competitor ad URLs from Air
 ## License
 
 MIT
+
+## Run in Docker (`linux/amd64` & `linux/arm64`)
+
+Run bulk video ad creative breakdowns anywhere (local Mac/Linux, CI, n8n, or cloud jobs) with zero Python setup:
+
+```bash
+docker run --rm \
+  -v "$PWD:/work" \
+  -e SUPRSONIC_API_KEY="omk_your_key" \
+  suprsonicai/video-ad-breakdown https://www.youtube.com/watch?v=jNQXAC9IVRw --format markdown
+```
+
+- **Docker Hub:** `suprsonicai/video-ad-breakdown:latest`
+- **GHCR:** `ghcr.io/founden-bot/video-ad-breakdown:latest`
+- **No-code web tool:** [suprsonic.ai/ad-breakdown](https://suprsonic.ai/ad-breakdown?utm_source=dockerhub&utm_medium=video-ad-breakdown)
+- **Free API key (25 credits, no card):** [suprsonic.ai/get-api-key](https://suprsonic.ai/get-api-key?utm_source=dockerhub&utm_medium=video-ad-breakdown)
+- **Pro Annual Pass ($290 for 24,000 non-expiring credits, save $58):** [suprsonic.ai/get-api-key?buy_pack=annual_pro_290](https://suprsonic.ai/get-api-key?buy_pack=annual_pro_290&utm_source=dockerhub&utm_medium=video-ad-breakdown)
