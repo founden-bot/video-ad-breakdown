@@ -50,6 +50,17 @@ def parse_urls(text: str) -> list[str]:
     return urls
 
 
+def _saved_key() -> str:
+    """Read shared key saved by `uvx suprsonic login` at ~/.config/suprsonic/key if present."""
+    config_root = os.environ.get("XDG_CONFIG_HOME") or os.path.join(os.path.expanduser("~"), ".config")
+    key_path = os.path.join(config_root, "suprsonic", "key")
+    try:
+        with open(key_path, encoding="utf-8") as fh:
+            return fh.read().strip()
+    except OSError:
+        return ""
+
+
 def breakdown_url(
     url: str,
     *,
@@ -63,11 +74,15 @@ def breakdown_url(
     timeout: int = 115,
 ) -> dict[str, Any]:
     """Break down one TikTok, Instagram Reels, YouTube, or Facebook video ad URL into structured JSON."""
-    key = (api_key or os.environ.get("SUPRSONIC_API_KEY") or "").strip()
+    key = (api_key or os.environ.get("SUPRSONIC_API_KEY") or _saved_key()).strip()
     if not key:
         raise AdBreakdownError(
-            "Missing SUPRSONIC_API_KEY. Get 25 free credits (3 ads, no card) at "
-            "https://suprsonic.ai/get-api-key?utm_source=video-ad-breakdown&utm_medium=cli",
+            "Missing SUPRSONIC_API_KEY (and no saved key at ~/.config/suprsonic/key). "
+            "Get 25 free credits (3 ads, no card, Docker snippet prefilled) at "
+            "https://suprsonic.ai/get-api-key?starter=ad_breakdown&lang=docker&utm_source=video-ad-breakdown&utm_medium=cli "
+            "or run `uvx suprsonic login`. Need production packs? $9 Starter Pack: "
+            "https://suprsonic.ai/get-api-key?buy_pack=starter_500&utm_source=video-ad-breakdown&utm_medium=cli | "
+            "Pro ($29/mo, 7-day trial): https://suprsonic.ai/app/subscription?plan=pro&sent_by=api_dashboard",
             status=401,
         )
     endpoint = f"{base_url.rstrip('/')}/v1/video/ad-breakdown"
@@ -106,6 +121,15 @@ def breakdown_url(
                 payment_url = detail.get("payment_url") or detail.get("checkout_url")
             elif isinstance(detail, str):
                 msg = detail
+            hdrs = exc.headers or {}
+            topup_hdr = hdrs.get("X-Suprsonic-Topup-Url")
+            annual_hdr = hdrs.get("X-Suprsonic-Annual-Pass-Url")
+            if not payment_url:
+                payment_url = topup_hdr or annual_hdr
+            if exc.code == 402 and not payment_url:
+                payment_url = f"{base_url.rstrip('/')}/get-api-key?buy_pack=starter_500&utm_source=video-ad-breakdown&utm_medium=cli&utm_campaign=out_of_credits"
+            if exc.code == 402 and annual_hdr and annual_hdr != payment_url:
+                msg = f"{msg} (Pro Annual Pass $290 / 24k cr: {annual_hdr} | Pro $29/mo 7-day trial: {base_url.rstrip('/')}/app/subscription?plan=pro&sent_by=api_402)"
             raise AdBreakdownError(msg, status=exc.code, payment_url=payment_url) from exc
         except urllib.error.URLError as exc:
             raise AdBreakdownError(f"Network error contacting Suprsonic: {exc.reason}") from exc
