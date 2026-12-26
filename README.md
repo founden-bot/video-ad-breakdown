@@ -104,3 +104,9 @@ docker run --rm \
 - **No-code web tool:** [suprsonic.ai/ad-breakdown](https://suprsonic.ai/ad-breakdown?utm_source=dockerhub&utm_medium=video-ad-breakdown)
 - **Free API key (25 credits, no card):** [suprsonic.ai/get-api-key](https://suprsonic.ai/get-api-key?utm_source=dockerhub&utm_medium=video-ad-breakdown)
 - **Pro Annual Pass ($290 for 24,000 non-expiring credits, save $58):** [suprsonic.ai/get-api-key?buy_pack=annual_pro_290](https://suprsonic.ai/get-api-key?buy_pack=annual_pro_290&utm_source=dockerhub&utm_medium=video-ad-breakdown)
+
+## 1-Click Login, Official MCP OCI Containers & Self-Serve Pricing
+
+- **1-click terminal login (saves `~/.config/suprsonic/key`, 25 free credits, no card):** `uvx suprsonic login`
+- **Multi-arch Docker & Official MCP Registry OCI:** `docker run --rm -i suprsonicai/video-mcp-server` (plus `suprsonicai/mcp-server`, `voice-mcp-server`, `video-mcp-server` with 1-click in-chat device login)
+- **Scale on Stripe (failed calls cost $0):** [Start 7-day Pro trial ($0 today, then $29/mo)](https://suprsonic.ai/app/subscription?plan=pro&sent_by=video_ad_breakdown&screen_hint=signup) | [$9 Starter Pack (500 cr)](https://suprsonic.ai/get-api-key?buy_pack=starter_500&utm_source=github&utm_medium=video_ad_breakdown) | [$29 Developer Pack (2,500 cr)](https://suprsonic.ai/get-api-key?buy_pack=dev_29&utm_source=github&utm_medium=video_ad_breakdown) | [$290 Pro Annual Pass (24,000 cr)](https://suprsonic.ai/get-api-key?buy_pack=annual_pro_290&utm_source=github&utm_medium=video_ad_breakdown)
