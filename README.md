@@ -81,17 +81,9 @@ Download 1-click workflow JSON templates for feeding competitor ad URLs from Air
 
 - **8 credits per ad breakdown** ($0 on failed downloads or private posts)
 - **25 free credits on signup** (3 full ads, no card required)
-- **One-time Stripe packs (no subscription):** [$9 Starter Pack (500 cr = 62 ads)](https://suprsonic.ai/get-api-key?buy_pack=starter_500&sent_by=ad_breakdown&utm_source=video-ad-breakdown&utm_medium=github) · [$29 Developer Pack (2,500 cr = 312 ads)](https://suprsonic.ai/get-api-key?buy_pack=dev_29&sent_by=ad_breakdown&utm_source=video-ad-breakdown&utm_medium=github)
+- **One-time Stripe packs (no subscription):** [$9 Starter Pack (500 cr = 62 ads)](https://suprsonic.ai/get-api-key?buy_pack=starter_500&sent_by=ad_breakdown&utm_source=video-ad-breakdown&utm_medium=github) · [$29 Developer Pack (2,500 cr = 312 ads)](https://suprsonic.ai/get-api-key?buy_pack=dev_29&sent_by=ad_breakdown&utm_source=video-ad-breakdown&utm_medium=github) · [$290 Pro Annual Pass (24,000 cr = 3,000 ads, +17% bonus)](https://suprsonic.ai/get-api-key?buy_pack=annual_pro_290&sent_by=ad_breakdown&utm_source=video-ad-breakdown&utm_medium=github)
+- **Zero-login live tester & briefs:** Try Suprsonic capabilities without signing up in the [Interactive API Playground](https://suprsonic.ai/playground?utm_source=video-ad-breakdown&utm_medium=github) or browse [Developer Briefs](https://suprsonic.ai/briefs?utm_source=video-ad-breakdown&utm_medium=github).
 
 ## License
 
 MIT
-
-## Live Browser Tools, Agent Skills & Hugging Face Spaces
-
-Try Suprsonic capabilities directly in your browser (25 free credits on signup, no card; failed calls cost $0; keyless x402 & Stripe MPP available from `$0.01-$0.18/call`):
-
-- **Video & Audio:** [TikTok Downloader](https://suprsonic.ai/tiktok-video-downloader), [Facebook Downloader](https://suprsonic.ai/facebook-video-downloader), [Video Clipper](https://suprsonic.ai/video-clipper), [SRT/VTT Subtitle Generator](https://suprsonic.ai/subtitle-generator), [Video to Frames](https://suprsonic.ai/video-to-frames), [Audio Transcriber](https://suprsonic.ai/audio-transcriber), [Ad Breakdown](https://suprsonic.ai/ad-breakdown)
-- **Web Data & Enrichment:** [Email Verifier](https://suprsonic.ai/email-verifier), [Work Email Finder](https://suprsonic.ai/email-finder), [Phone Validator](https://suprsonic.ai/phone-validator), [Google Maps Scraper](https://suprsonic.ai/google-maps-scraper), [Company Enrichment](https://suprsonic.ai/company-enrichment), [Website Screenshot](https://suprsonic.ai/website-screenshot)
-- **Document AI & Media:** [Invoice OCR Parser](https://suprsonic.ai/invoice-parser), [Background Remover](https://suprsonic.ai/background-remover), [File Converter](https://suprsonic.ai/file-converter), [JSON Extractor](https://suprsonic.ai/json-extractor)
-- **Ecosystem:** [14 Agent Skills](https://github.com/founden-bot/suprsonic-skills) | [20 Live Hugging Face Spaces](https://huggingface.co/suprsonic) | [n8n Verified Node & 9 Blueprints](https://github.com/founden-bot/n8n-suprsonic-workflows)
