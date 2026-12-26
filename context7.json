@@ -1,0 +1,18 @@
+{
+  "$schema": "https://context7.com/schema/context7.json",
+  "projectTitle": "video-ad-breakdown (TikTok, Instagram Reels & YouTube Ad Teardown CLI, SDK & API)",
+  "description": "Turn TikTok, Instagram Reels, YouTube, and Facebook video ad URLs into structured hooks, scripts, pacing metrics, and scene-by-scene storyboards (JSON, CSV, Markdown briefs) via Suprsonic POST /v1/video/ad-breakdown.",
+  "folders": [
+    "."
+  ],
+  "excludeFolders": [
+    ".git",
+    "node_modules",
+    "__pycache__"
+  ],
+  "rules": [
+    "Node.js CLI/SDK: `npm install video-ad-breakdown` (`breakDownAd`, `breakDownAds`, `toCsv`, `toMarkdown`). Python: `pip install suprsonic>=0.3.20` (`client.ad_breakdown(url=...)`).",
+    "No-code web bulk tool (1 to 100 ads): https://suprsonic.ai/ad-breakdown. Zero-login playground: https://suprsonic.ai/playground.",
+    "8 credits per full ad breakdown; cached repeats within 1 hour and failed downloads cost $0. 25 free credits on signup (3 full ads, no card)."
+  ]
+}
