@@ -4,7 +4,7 @@ build-backend = "hatchling.build"
 
 [project]
 name = "video-ad-breakdown"
-version = "0.1.0"
+version = "0.1.1"
 description = "Bulk reverse-engineer TikTok, Instagram Reels, and YouTube video ads into structured hooks, scripts, transcripts, pacing metrics, and scene-by-scene storyboards (CSV, Markdown, JSON)."
 readme = "README.md"
 license = "MIT"

@@ -28,7 +28,7 @@ export SUPRSONIC_API_KEY="omk_..."
 
 Or use Suprsonic's official Python SDK directly from PyPI (`pip install suprsonic>=0.3.19` and call `client.ad_breakdown(url=...)`), or run zero-install in Node.js (`npx video-ad-breakdown <url>` via [npm](https://www.npmjs.com/package/video-ad-breakdown)).
 
-Get a free API key with **25 free credits (3 full ad breakdowns, no card)** at [suprsonic.ai/get-api-key](https://suprsonic.ai/get-api-key?utm_source=video-ad-breakdown&utm_medium=github). After that, buy prepaid Stripe credit packs once ($9 for 500 credits = 62 ads, $29 for 2,500 credits = 312 ads, no subscription, credits never expire).
+Get a free API key with **25 free credits (3 full ad breakdowns, no card)** at [suprsonic.ai/get-api-key](https://suprsonic.ai/get-api-key?utm_source=video-ad-breakdown&utm_medium=github). After that, buy prepaid Stripe credit packs once ($9 for 500 credits = 62 ads, $29 for 2,500 credits = 312 ads, no subscription, valid for 12 months).
 
 ### Break down a single ad
 
@@ -103,7 +103,7 @@ docker run --rm \
 - **GHCR:** `ghcr.io/founden-bot/video-ad-breakdown:latest`
 - **No-code web tool:** [suprsonic.ai/ad-breakdown](https://suprsonic.ai/ad-breakdown?utm_source=dockerhub&utm_medium=video-ad-breakdown)
 - **Free API key (25 credits, no card):** [suprsonic.ai/get-api-key](https://suprsonic.ai/get-api-key?utm_source=dockerhub&utm_medium=video-ad-breakdown)
-- **Pro Annual Pass ($290 for 24,000 non-expiring credits, save $58):** [suprsonic.ai/get-api-key?buy_pack=annual_pro_290](https://suprsonic.ai/get-api-key?buy_pack=annual_pro_290&utm_source=dockerhub&utm_medium=video-ad-breakdown)
+- **Pro Annual Pass ($290 for 24,000 credits valid for 12 months, save $58):** [suprsonic.ai/get-api-key?buy_pack=annual_pro_290](https://suprsonic.ai/get-api-key?buy_pack=annual_pro_290&utm_source=dockerhub&utm_medium=video-ad-breakdown)
 
 ## 1-Click Login, Official MCP OCI Containers & Self-Serve Pricing
 

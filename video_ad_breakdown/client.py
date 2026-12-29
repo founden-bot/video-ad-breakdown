@@ -15,7 +15,7 @@ from dataclasses import dataclass
 from typing import Any, Optional
 
 DEFAULT_BASE_URL = "https://suprsonic.ai"
-VERSION = "0.1.0"
+VERSION = "0.1.1"
 _URL_RE = re.compile(r"https?://[^\s,\"'<>]+", re.IGNORECASE)
 
 

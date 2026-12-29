@@ -1,6 +1,6 @@
 {
   "name": "video-ad-breakdown",
-  "version": "0.1.2",
+  "version": "0.1.3",
   "description": "Turn TikTok, Instagram Reels, and YouTube video ad URLs into structured hook, script, transcript, pacing, and scene-by-scene breakdowns from Node.js or CLI. Zero dependencies; export CSV, JSON, or Markdown briefs.",
   "license": "MIT",
   "type": "module",

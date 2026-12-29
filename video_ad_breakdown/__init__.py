@@ -2,7 +2,7 @@
 
 from .client import AdBreakdownError, BreakdownResult, breakdown_many, breakdown_url, export_csv, export_markdown, export_scenes_csv
 
-__version__ = "0.1.0"
+__version__ = "0.1.1"
 __all__ = [
     "AdBreakdownError",
     "BreakdownResult",
